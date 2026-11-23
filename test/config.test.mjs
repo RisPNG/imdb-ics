@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadConfig, SOURCES } from '../src/config.mjs';
 
-test('137 unique sources and all-day default preserve the requested IDs and existing subscription paths', () => {
+test('180 unique sources and all-day default preserve the requested IDs and existing subscription paths', () => {
   assert.deepEqual(SOURCES.map((source) => source.id), [
     'in0000248', 'in0000243', 'in0000244', 'nm0319213', 'nm1551598',
     'nm0252230', 'nm10735410', 'nm2255973', 'nm0671567', 'nm0350453', 'nm0151419',
@@ -30,9 +30,18 @@ test('137 unique sources and all-day default preserve the requested IDs and exis
     'nm3729894', 'nm2468471', 'nm0411226', 'nm0713604', 'nm0951132',
     'nm1935071', 'nm2834062', 'nm0641944', 'nm1981893', 'nm5579304',
     'nm0056187', 'nm0784094', 'nm0828177',
+    'nm2401020', 'nm2804503', 'nm0083348', 'nm0528335', 'nm7838852',
+    'nm5018289', 'nm7501381', 'nm2810287', 'nm1901842', 'nm7232332',
+    'nm1199811', 'nm3109964', 'nm1093951', 'nm0760796', 'nm4010671',
+    'nm0719637', 'nm0000332', 'nm0748620', 'nm0488953', 'nm4043618',
+    'nm0938950', 'nm1176985', 'nm0000140', 'nm0348231', 'nm0004874',
+    'nm0695435', 'nm0498278', 'nm0000120', 'nm0000352', 'nm0000148',
+    'nm0000402', 'nm0000027', 'nm0000204', 'nm0000489', 'nm0799777',
+    'nm0536866', 'nm2355635', 'nm0604742', 'nm0736622', 'nm2395586',
+    'nm0352778', 'nm1297015', 'nm2396647',
   ]);
-  assert.equal(new Set(SOURCES.map((source) => source.id)).size, 137);
-  assert.equal(new Set(SOURCES.map((source) => source.slug)).size, 137);
+  assert.equal(new Set(SOURCES.map((source) => source.id)).size, 180);
+  assert.equal(new Set(SOURCES.map((source) => source.slug)).size, 180);
   assert.deepEqual(SOURCES.slice(0, 5).map((source) => source.slug), ['marvel', 'star-wars', 'dc', 'vince-gilligan', 'justin-roiland']);
   assert(SOURCES.slice(5).every((source) => source.kind === 'name'));
   assert.equal(loadConfig({}).eventTimeMode, 'date');

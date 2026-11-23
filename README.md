@@ -143,8 +143,54 @@ The website uses semantic HTML, a shared stylesheet, system fonts, and a small o
 | Shaquille O'Neal | [nm0641944](https://www.imdb.com/name/nm0641944/) | `shaquille-o-neal.ics` |
 | Riz Ahmed | [nm1981893](https://www.imdb.com/name/nm1981893/) | `riz-ahmed.ics` |
 | Felix Kjellberg | [nm5579304](https://www.imdb.com/name/nm5579304/) | `felix-kjellberg.ics` |
+| Sacha Baron Cohen | [nm0056187](https://www.imdb.com/name/nm0056187/) | `sacha-baron-cohen.ics` |
+| Mazlan Senario | [nm0784094](https://www.imdb.com/name/nm0784094/) | `mazlan-senario.ics` |
+| Steve-O | [nm0828177](https://www.imdb.com/name/nm0828177/) | `steve-o.ics` |
+| Will Poulter | [nm2401020](https://www.imdb.com/name/nm2401020/) | `will-poulter.ics` |
+| Matt Jones | [nm2804503](https://www.imdb.com/name/nm2804503/) | `matt-jones.ics` |
+| Brad Bird | [nm0083348](https://www.imdb.com/name/nm0083348/) | `brad-bird.ics` |
+| Jeffrey Lynch | [nm0528335](https://www.imdb.com/name/nm0528335/) | `jeffrey-lynch.ics` |
+| Iñaki Godoy | [nm7838852](https://www.imdb.com/name/nm7838852/) | `inaki-godoy.ics` |
+| Mackenyu | [nm5018289](https://www.imdb.com/name/nm5018289/) | `mackenyu.ics` |
+| Taz Skylar | [nm7501381](https://www.imdb.com/name/nm7501381/) | `taz-skylar.ics` |
+| David Dastmalchian | [nm2810287](https://www.imdb.com/name/nm2810287/) | `david-dastmalchian.ics` |
+| Dichen Lachman | [nm1901842](https://www.imdb.com/name/nm1901842/) | `dichen-lachman.ics` |
+| Karen Fukuhara | [nm7232332](https://www.imdb.com/name/nm7232332/) | `karen-fukuhara.ics` |
+| Masi Oka | [nm1199811](https://www.imdb.com/name/nm1199811/) | `masi-oka.ics` |
+| Brian Tyree Henry | [nm3109964](https://www.imdb.com/name/nm3109964/) | `brian-tyree-henry.ics` |
+| Aaron Taylor-Johnson | [nm1093951](https://www.imdb.com/name/nm1093951/) | `aaron-taylor-johnson.ics` |
+| Hiroyuki Sanada | [nm0760796](https://www.imdb.com/name/nm0760796/) | `hiroyuki-sanada.ics` |
+| Andrew Koji | [nm4010671](https://www.imdb.com/name/nm4010671/) | `andrew-koji.ics` |
+| Jeremy Renner | [nm0719637](https://www.imdb.com/name/nm0719637/) | `jeremy-renner.ics` |
+| Don Cheadle | [nm0000332](https://www.imdb.com/name/nm0000332/) | `don-cheadle.ics` |
+| Paul Rudd | [nm0748620](https://www.imdb.com/name/nm0748620/) | `paul-rudd.ics` |
+| Brie Larson | [nm0488953](https://www.imdb.com/name/nm0488953/) | `brie-larson.ics` |
+| Tom Holland | [nm4043618](https://www.imdb.com/name/nm4043618/) | `tom-holland.ics` |
+| Benedict Wong | [nm0938950](https://www.imdb.com/name/nm0938950/) | `benedict-wong.ics` |
+| Dave Bautista | [nm1176985](https://www.imdb.com/name/nm1176985/) | `dave-bautista.ics` |
+| Michael Douglas | [nm0000140](https://www.imdb.com/name/nm0000140/) | `michael-douglas.ics` |
+| Sean Gunn | [nm0348231](https://www.imdb.com/name/nm0348231/) | `sean-gunn.ics` |
+| Vin Diesel | [nm0004874](https://www.imdb.com/name/nm0004874/) | `vin-diesel.ics` |
+| Chris Pratt | [nm0695435](https://www.imdb.com/name/nm0695435/) | `chris-pratt.ics` |
+| Stan Lee | [nm0498278](https://www.imdb.com/name/nm0498278/) | `stan-lee.ics` |
+| Jim Carrey | [nm0000120](https://www.imdb.com/name/nm0000120/) | `jim-carrey.ics` |
+| Vincent D'Onofrio | [nm0000352](https://www.imdb.com/name/nm0000352/) | `vincent-d-onofrio.ics` |
+| Harrison Ford | [nm0000148](https://www.imdb.com/name/nm0000148/) | `harrison-ford.ics` |
+| Carrie Fisher | [nm0000402](https://www.imdb.com/name/nm0000402/) | `carrie-fisher.ics` |
+| Alec Guinness | [nm0000027](https://www.imdb.com/name/nm0000027/) | `alec-guinness.ics` |
+| Natalie Portman | [nm0000204](https://www.imdb.com/name/nm0000204/) | `natalie-portman.ics` |
+| Christopher Lee | [nm0000489](https://www.imdb.com/name/nm0000489/) | `christopher-lee.ics` |
+| J.K. Simmons | [nm0799777](https://www.imdb.com/name/nm0799777/) | `j-k-simmons.ics` |
+| Matthew Maher | [nm0536866](https://www.imdb.com/name/nm0536866/) | `matthew-maher.ics` |
+| Ben Schwartz | [nm2355635](https://www.imdb.com/name/nm2355635/) | `ben-schwartz.ics` |
+| Jeffrey Dean Morgan | [nm0604742](https://www.imdb.com/name/nm0604742/) | `jeffrey-dean-morgan.ics` |
+| Seth Rogen | [nm0736622](https://www.imdb.com/name/nm0736622/) | `seth-rogen.ics` |
+| Christopher Mintz-Plasse | [nm2395586](https://www.imdb.com/name/nm2395586/) | `christopher-mintz-plasse.ics` |
+| Bill Hader | [nm0352778](https://www.imdb.com/name/nm0352778/) | `bill-hader.ics` |
+| Emma Stone | [nm1297015](https://www.imdb.com/name/nm1297015/) | `emma-stone.ics` |
+| Michael Hollick | [nm2396647](https://www.imdb.com/name/nm2396647/) | `michael-hollick.ics` |
 
-The configured set contains three interests and 134 people, giving 137 source calendars and one combined calendar, or 138 feeds in total. Edit `SOURCES` in `src/config.mjs` to add or change sources. This is a fixed source list and does not automatically synchronise with an IMDb favourites page.
+The configured set contains three interests and 177 people, giving 180 source calendars and one combined calendar, or 181 feeds in total. Edit `SOURCES` in `src/config.mjs` to add or change sources. This is a fixed source list and does not automatically synchronise with an IMDb favourites page.
 
 All releases includes dates from 1 January two years before the current year through 31 December three years after it. In 2026, that is 1 January 2024 through 31 December 2029, inclusive. The window advances each 1 January in UTC without requiring a source refresh. Individual people and interest calendars keep their full date range. Every feed publishes active releases with their source attribution and episode groups. The saved archive retains every event and revision, including cancellations and events outside the combined feed's published window.
 
@@ -303,9 +349,9 @@ The homepage has the combined subscription, three interest calendars, and an alp
 
 The central palette uses IMDb-inspired yellow accents, a dark header, and system light/dark preferences. Keyboard focus, skip navigation, and print and narrow-screen styles remain available. The copy script uses the browser Clipboard API. If it is unavailable, the visible address can be copied manually. A refused clipboard write selects the address and announces the fallback. CSP permits only the required same-origin stylesheet, script, and images, restricts framing and other unneeded resources, and responses include `X-Content-Type-Options: nosniff`.
 
-The 137 images are saved in `public/images/`, with their source URLs and dimensions recorded in `src/profile-images.json`. People use single-person headshots or portraits framed around the head and shoulders. Keep suitable portraits when updating the collection, and replace missing pictures or wider shots selectively. Use an existing source portrait rendition where available. IMDb, official profiles, agency pages, publishers, and Wikimedia Commons provide the saved photos. Commons images retain their photographer and licence credits in the manifest and on the profile page. Pages never request image metadata or remote images at runtime. To replace an image, save the new local asset and update its manifest entry with the source URL, accurate dimensions, and any required credit. `src/profiles.json` contains brief original summaries based on established work, with direct references and no automatic biography updates.
+The 180 images are saved in `public/images/`, with their source URLs and dimensions recorded in `src/profile-images.json`. People use single-person headshots or portraits framed around the head and shoulders. Keep suitable portraits when updating the collection, and replace missing pictures or wider shots selectively. Use an existing source portrait rendition where available. IMDb, official profiles, agency pages, publishers, and Wikimedia Commons provide the saved photos. Commons images retain their photographer and licence credits in the manifest and on the profile page. Pages never request image metadata or remote images at runtime. To replace an image, save the new local asset and update its manifest entry with the source URL, accurate dimensions, and any required credit. `src/profiles.json` contains brief original summaries based on established work, with direct references and no automatic biography updates.
 
-The project check validates all 137 source pages as well as homepage loading, ready, saved-data, and error states in both time modes. It checks local navigation and assets, source coverage, image dimensions, accessible address labels, copy targets, and byte budgets. Tests also cover copying success and failure, source-specific release lists, canonical page redirects, and existing feed behaviour.
+The project check validates all 180 source pages as well as homepage loading, ready, saved-data, and error states in both time modes. It checks local navigation and assets, source coverage, image dimensions, accessible address labels, copy targets, and byte budgets. Tests also cover copying success and failure, source-specific release lists, canonical page redirects, and existing feed behaviour.
 
 The capacity regression uses the configured source count and more than 62,000 events, including shared releases, episode batches, and cancellation history. Its initial snapshot exceeds the previous 64 MiB uncompressed limit. The first filtered refresh cancels thousands of previously published releases while preserving every historical UID and the releases that remain eligible. It checks repeated HTTP downloads, gzip round trips, HEAD and conditional requests, paused identity and compressed downloads during refresh and persistence, interrupted clients, and a separate-process restart that preserves every calendar byte. Each phase uses the configured 192 MiB heap limit and checks that peak process memory stays below 512 MiB. This fixture covers the current production scale rather than guaranteeing capacity for every possible source collection.
 

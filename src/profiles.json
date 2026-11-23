@@ -918,5 +918,263 @@
     "roles": ["Stunt performer", "Comedian", "Writer"],
     "knownFor": ["Jackass", "Jackass: The Movie", "Wildboyz"],
     "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0828177/" }]
+  },
+  "will-poulter": {
+    "summary": "Will Poulter is a British actor whose films include We're the Millers, The Maze Runner, and Detroit. He played Adam Warlock in Guardians of the Galaxy Vol. 3 and appeared in The Bear.",
+    "roles": ["Actor", "Writer", "Producer"],
+    "knownFor": ["We're the Millers", "The Maze Runner", "Detroit"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm2401020/" }]
+  },
+  "matt-jones": {
+    "summary": "Matt Jones is an American actor best known for playing Badger in Breaking Bad. He reprised the role in El Camino and appeared in Mom and Wheels of Fortune.",
+    "roles": ["Actor", "Director", "Producer"],
+    "knownFor": ["Breaking Bad", "Mom", "El Camino"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm2804503/" }]
+  },
+  "brad-bird": {
+    "summary": "Brad Bird is an American director and writer who won Academy Awards for The Incredibles and Ratatouille. He also directed The Iron Giant and Mission: Impossible - Ghost Protocol, and worked on The Simpsons.",
+    "roles": ["Writer", "Director"],
+    "knownFor": ["The Incredibles", "Ratatouille", "Incredibles 2"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0083348/" }]
+  },
+  "jeffrey-lynch": {
+    "summary": "Jeffrey Lynch is credited in the art and animation departments, with credits that include Mission: Impossible - Ghost Protocol, Tomorrowland, and Spider-Man. He is also credited as a director.",
+    "roles": ["Art department", "Animation department", "Director"],
+    "knownFor": ["Mission: Impossible - Ghost Protocol", "Tomorrowland", "Spider-Man"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0528335/" }]
+  },
+  "inaki-godoy": {
+    "summary": "Iñaki Godoy is a Mexican actor who plays Monkey D. Luffy in Netflix's live-action One Piece. His work also includes The Imperfects and Centauro's Woman.",
+    "roles": ["Actor"],
+    "knownFor": ["One Piece", "The Imperfects", "Centauro's Woman"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm7838852/" }]
+  },
+  "mackenyu": {
+    "summary": "Mackenyu is a Japanese actor who plays Roronoa Zoro in Netflix's live-action One Piece. His work also includes Knights of the Zodiac and Rurouni Kenshin: The Final.",
+    "roles": ["Actor"],
+    "knownFor": ["One Piece", "Knights of the Zodiac", "Rurouni Kenshin: The Final"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm5018289/" }]
+  },
+  "taz-skylar": {
+    "summary": "Taz Skylar is a British actor who plays Sanji in Netflix's live-action One Piece. He also appeared in Cleaner and has worked in film and television.",
+    "roles": ["Actor", "Writer"],
+    "knownFor": ["One Piece", "Cleaner"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm7501381/" }]
+  },
+  "david-dastmalchian": {
+    "summary": "David Dastmalchian is an American actor whose films include The Dark Knight, Ant-Man, Dune, Oppenheimer, and The Suicide Squad. He also appeared in Late Night with the Devil.",
+    "roles": ["Actor", "Producer", "Writer"],
+    "knownFor": ["Oppenheimer", "Dune", "The Suicide Squad"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm2810287/" }]
+  },
+  "dichen-lachman": {
+    "summary": "Dichen Lachman is a Nepalese-born Australian actress known for Severance, Dollhouse, and Agents of S.H.I.E.L.D. Her films include Jurassic World: Dominion and Kingdom of the Planet of the Apes.",
+    "roles": ["Actress", "Producer"],
+    "knownFor": ["Severance", "Jurassic World: Dominion", "Kingdom of the Planet of the Apes"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm1901842/" }]
+  },
+  "karen-fukuhara": {
+    "summary": "Karen Fukuhara is an American actress who plays Kimiko in The Boys and Katana in Suicide Squad. She also voices Kipo in Kipo and the Age of Wonderbeasts and appeared in Bullet Train.",
+    "roles": ["Actress"],
+    "knownFor": ["The Boys", "Suicide Squad", "Bullet Train"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm7232332/" }]
+  },
+  "masi-oka": {
+    "summary": "Masi Oka is a Japanese-American actor and visual effects artist who played Hiro Nakamura in Heroes. His credits include Hawaii Five-0, The Meg, and work at Industrial Light & Magic.",
+    "roles": ["Actor", "Visual Effects", "Producer"],
+    "knownFor": ["Heroes", "Hawaii Five-0", "The Meg"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm1199811/" }]
+  },
+  "brian-tyree-henry": {
+    "summary": "Brian Tyree Henry is an American actor who played Paper Boi in Atlanta and was nominated for an Academy Award for Causeway. His films include Bullet Train, Eternals, and Spider-Man: Into the Spider-Verse.",
+    "roles": ["Actor", "Producer"],
+    "knownFor": ["Spider-Man: Into the Spider-Verse", "Bullet Train", "Causeway"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm3109964/" }]
+  },
+  "aaron-taylor-johnson": {
+    "summary": "Aaron Taylor-Johnson is a British actor who won a Golden Globe for Nocturnal Animals. He starred in Kick-Ass and Nowhere Boy and played Quicksilver in Avengers: Age of Ultron.",
+    "roles": ["Actor", "Writer"],
+    "knownFor": ["Nocturnal Animals", "Kick-Ass", "Nowhere Boy"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm1093951/" }]
+  },
+  "hiroyuki-sanada": {
+    "summary": "Hiroyuki Sanada is a Japanese actor whose work spans Japanese cinema and Hollywood films. He starred in The Twilight Samurai and Shōgun, and appeared in The Last Samurai, The Wolverine, and Bullet Train.",
+    "roles": ["Actor", "Producer"],
+    "knownFor": ["The Twilight Samurai", "Shōgun", "The Wolverine"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0760796/" }]
+  },
+  "andrew-koji": {
+    "summary": "Andrew Koji is a British actor who starred as Ah Sahm in Warrior. His film work includes Bullet Train and Snake Eyes: G.I. Joe Origins.",
+    "roles": ["Actor", "Producer", "Writer"],
+    "knownFor": ["Warrior", "Bullet Train", "Snake Eyes"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm4010671/" }]
+  },
+  "jeremy-renner": {
+    "summary": "Jeremy Renner is an American actor who was nominated for Academy Awards for The Hurt Locker and The Town. He plays Hawkeye in the Marvel Cinematic Universe and also starred in Wind River and Mayor of Kingstown.",
+    "roles": ["Actor", "Producer"],
+    "knownFor": ["The Hurt Locker", "Wind River", "The Town"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0719637/" }]
+  },
+  "don-cheadle": {
+    "summary": "Don Cheadle is an American actor, producer, and director whose films include Hotel Rwanda, Crash, and Ocean's Eleven. He played James Rhodes in the Marvel Cinematic Universe.",
+    "roles": ["Actor", "Producer", "Director"],
+    "knownFor": ["Crash", "The Guard", "Hotel Rwanda"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0000332/" }]
+  },
+  "paul-rudd": {
+    "summary": "Paul Rudd is an American actor, producer, and writer who plays Scott Lang in the Marvel Cinematic Universe. His comedies include Anchorman, Knocked Up, and I Love You, Man.",
+    "roles": ["Actor", "Producer", "Writer"],
+    "knownFor": ["Ant-Man", "Ant-Man and the Wasp", "I Love You, Man"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0748620/" }]
+  },
+  "brie-larson": {
+    "summary": "Brie Larson is an American actress who won an Academy Award for Room. She plays Carol Danvers in the Marvel Cinematic Universe and also appeared in Short Term 12 and Kong: Skull Island.",
+    "roles": ["Actress", "Producer"],
+    "knownFor": ["Room", "Captain Marvel", "Short Term 12"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0488953/" }]
+  },
+  "tom-holland": {
+    "summary": "Tom Holland is a British actor who plays Spider-Man in the Marvel Cinematic Universe. He also starred in Uncharted, Cherry, and The Impossible, and began his career in the stage production of Billy Elliot the Musical.",
+    "roles": ["Actor", "Producer"],
+    "knownFor": ["Spider-Man: Homecoming", "Spider-Man: Far from Home", "Captain America: Civil War"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm4043618/" }]
+  },
+  "benedict-wong": {
+    "summary": "Benedict Wong is a British actor who plays Wong in the Marvel Cinematic Universe. His credits also include Sunshine, The Martian, Nine Perfect Strangers, and 3 Body Problem.",
+    "roles": ["Actor", "Producer", "Writer"],
+    "knownFor": ["3 Body Problem", "Doctor Strange in the Multiverse of Madness", "Weapons"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0938950/" }]
+  },
+  "dave-bautista": {
+    "summary": "Dave Bautista is an American actor and former professional wrestler who plays Drax in the Guardians of the Galaxy films. His roles also include Blade Runner 2049, Dune, and Glass Onion.",
+    "roles": ["Actor", "Producer"],
+    "knownFor": ["Guardians of the Galaxy", "Guardians of the Galaxy: Vol. 2", "Blade Runner 2049"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm1176985/" }]
+  },
+  "michael-douglas": {
+    "summary": "Michael Douglas is an American actor and producer who won Academy Awards for acting in Wall Street and for producing One Flew Over the Cuckoo's Nest. He also played Hank Pym in the Marvel Cinematic Universe.",
+    "roles": ["Actor", "Producer", "Director"],
+    "knownFor": ["Behind the Candelabra", "Wall Street", "Fatal Attraction"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0000140/" }]
+  },
+  "sean-gunn": {
+    "summary": "Sean Gunn is an American actor who plays Kraglin in the Guardians of the Galaxy films and Maxwell Lord in Superman. He also performed on set as Rocket and played Kirk Gleason in Gilmore Girls.",
+    "roles": ["Actor", "Writer", "Producer"],
+    "knownFor": ["Guardians of the Galaxy: Vol. 2", "Guardians of the Galaxy", "Superman"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0348231/" }]
+  },
+  "vin-diesel": {
+    "summary": "Vin Diesel is an American actor and producer who leads the Fast & Furious franchise as Dominic Toretto. He also voices Groot in the Marvel Cinematic Universe and starred in the Riddick films.",
+    "roles": ["Actor", "Producer", "Director"],
+    "knownFor": ["Guardians of the Galaxy", "Furious 7", "The Fast and the Furious"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0004874/" }]
+  },
+  "chris-pratt": {
+    "summary": "Chris Pratt is an American actor who played Andy Dwyer in Parks and Recreation and Star-Lord in Guardians of the Galaxy. He also leads the Jurassic World films and voices Mario in The Super Mario Bros. Movie.",
+    "roles": ["Actor", "Producer"],
+    "knownFor": ["Guardians of the Galaxy", "Parks and Recreation", "Jurassic World"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0695435/" }]
+  },
+  "stan-lee": {
+    "summary": "Stan Lee was an American comic book writer, editor, and publisher who co-created Spider-Man, the Hulk, the X-Men, and many other Marvel characters. He appeared in cameos across Marvel films and served as an executive producer.",
+    "roles": ["Producer", "Writer"],
+    "knownFor": ["Black Panther", "Spider-Man: Homecoming", "Doctor Strange"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0498278/" }]
+  },
+  "jim-carrey": {
+    "summary": "Jim Carrey is a Canadian-American actor known for elastic physical comedy and later dramatic roles. His films include The Mask, The Truman Show, and Sonic the Hedgehog, in which he played Dr. Robotnik.",
+    "roles": ["Actor", "Writer", "Producer"],
+    "knownFor": ["Ace Ventura: Pet Detective", "Bruce Almighty", "Eternal Sunshine of the Spotless Mind"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0000120/" }]
+  },
+  "vincent-d-onofrio": {
+    "summary": "Vincent D'Onofrio is an American actor known for Full Metal Jacket, Men in Black, and Law & Order: Criminal Intent. He also played Wilson Fisk in Daredevil and Echo.",
+    "roles": ["Actor", "Producer", "Director"],
+    "knownFor": ["Men in Black", "The Cell", "Full Metal Jacket"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0000352/" }]
+  },
+  "harrison-ford": {
+    "summary": "Harrison Ford is an American actor best known for playing Han Solo in Star Wars and Indiana Jones in the Indiana Jones films. His work also includes Blade Runner and The Fugitive.",
+    "roles": ["Actor", "Producer"],
+    "knownFor": ["Witness", "Star Wars: Episode IV - A New Hope", "The Fugitive"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0000148/" }]
+  },
+  "carrie-fisher": {
+    "summary": "Carrie Fisher was an American actress and writer who played Princess Leia in the Star Wars films. She also wrote the novel Postcards from the Edge and several memoirs, and worked as a script doctor.",
+    "roles": ["Actress", "Writer"],
+    "knownFor": ["Star Wars: Episode IV - A New Hope", "Star Wars: Episode VI - Return of the Jedi", "Star Wars: Episode VIII - The Last Jedi"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0000402/" }]
+  },
+  "alec-guinness": {
+    "summary": "Alec Guinness was an English actor whose career spanned British comedies, epics, and Star Wars. He won an Academy Award for The Bridge on the River Kwai and played Obi-Wan Kenobi in the original Star Wars trilogy.",
+    "roles": ["Actor", "Writer"],
+    "knownFor": ["Star Wars: Episode IV - A New Hope", "The Bridge on the River Kwai", "Kind Hearts and Coronets"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0000027/" }]
+  },
+  "natalie-portman": {
+    "summary": "Natalie Portman is an actress, producer, and director who won an Academy Award for Black Swan. She played Padmé Amidala in the Star Wars prequels and Jane Foster in the Thor films.",
+    "roles": ["Actress", "Producer", "Director"],
+    "knownFor": ["Black Swan", "V for Vendetta", "Jackie"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0000204/" }]
+  },
+  "christopher-lee": {
+    "summary": "Christopher Lee was an English actor whose career lasted more than six decades. He played Count Dracula for Hammer Films, Saruman in The Lord of the Rings, and Count Dooku in Star Wars.",
+    "roles": ["Actor", "Producer"],
+    "knownFor": ["The Lord of the Rings: The Fellowship of the Ring", "Star Wars: Episode II - Attack of the Clones", "The Lord of the Rings: The Two Towers"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0000489/" }]
+  },
+  "j-k-simmons": {
+    "summary": "J.K. Simmons is an American actor who won an Academy Award for Whiplash. He played J. Jonah Jameson in Spider-Man films and Commissioner Gordon in the DC Extended Universe.",
+    "roles": ["Actor"],
+    "knownFor": ["Whiplash", "Juno", "Up in the Air"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0799777/" }]
+  },
+  "matthew-maher": {
+    "summary": "Matthew Maher is an American actor who has worked in film, television, and performance capture. His credits include Gone Baby Gone, Captain Marvel, and Relay.",
+    "roles": ["Actor"],
+    "knownFor": ["Gone Baby Gone", "Captain Marvel", "Relay"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0536866/" }]
+  },
+  "ben-schwartz": {
+    "summary": "Ben Schwartz is an American actor and comedian who played Jean-Ralphio in Parks and Recreation. He voices Sonic in the Sonic the Hedgehog films and starred in The Afterparty.",
+    "roles": ["Actor", "Writer", "Producer"],
+    "knownFor": ["Parks and Recreation", "Sonic the Hedgehog 3", "The Afterparty"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm2355635/" }]
+  },
+  "jeffrey-dean-morgan": {
+    "summary": "Jeffrey Dean Morgan is an American actor who played the Comedian in Watchmen and Negan in The Walking Dead. He also starred in Supernatural, Rampage, and The Good Wife.",
+    "roles": ["Actor", "Producer"],
+    "knownFor": ["Watchmen", "Rampage", "The Walking Dead"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0604742/" }]
+  },
+  "seth-rogen": {
+    "summary": "Seth Rogen is a Canadian-American actor, writer, and producer who co-wrote Superbad and co-directed This Is the End. His work includes Pineapple Express, The Boys, and The Studio.",
+    "roles": ["Producer", "Actor", "Writer"],
+    "knownFor": ["This Is the End", "Superbad", "Pineapple Express"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0736622/" }]
+  },
+  "christopher-mintz-plasse": {
+    "summary": "Christopher Mintz-Plasse is an American actor best known for playing Fogell in Superbad, followed by Kick-Ass. His work also includes How to Train Your Dragon and The Boys.",
+    "roles": ["Actor", "Producer", "Writer"],
+    "knownFor": ["Superbad", "Kick-Ass", "Kick-Ass 2"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm2395586/" }]
+  },
+  "bill-hader": {
+    "summary": "Bill Hader is an American actor, writer, and producer who was a cast member of Saturday Night Live. He co-created and starred in Barry, and appeared in Superbad, Inside Out, and It: Chapter Two.",
+    "roles": ["Actor", "Writer", "Producer"],
+    "knownFor": ["The Skeleton Twins", "Inside Out", "It: Chapter Two"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0352778/" }]
+  },
+  "emma-stone": {
+    "summary": "Emma Stone is an American actress who won Academy Awards for La La Land and Poor Things. Her work also includes Easy A, Birdman, The Favourite, and The Amazing Spider-Man.",
+    "roles": ["Actress", "Producer"],
+    "knownFor": ["La La Land", "Easy A", "Poor Things"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm1297015/" }]
+  },
+  "michael-hollick": {
+    "summary": "Michael Hollick is an American actor who voiced and performed Niko Bellic in Grand Theft Auto IV. His television credits include Law & Order: Special Victims Unit and Hawaii Five-0.",
+    "roles": ["Actor", "Stunts"],
+    "knownFor": ["Grand Theft Auto IV", "Law & Order: Special Victims Unit", "Hawaii Five-0"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm2396647/" }]
   }
 }
