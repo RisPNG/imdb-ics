@@ -1647,5 +1647,149 @@
     "alt": "Michael Hollick",
     "caption": "Michael Hollick",
     "credit": "Nehrams2020 (CC BY-SA 3.0)"
+  },
+  "walton-goggins": {
+    "path": "/images/walton-goggins.jpg",
+    "width": 320,
+    "height": 452,
+    "sourceUrl": "https://www.imdb.com/name/nm0324658/",
+    "imageUrl": "https://m.media-amazon.com/images/M/MV5BNGI4ZDdiN2YtNTk0Yy00ZDJmLTllYjgtMzAyNGZiYzY2MTY4XkEyXkFqcGc@._V1_QL85_UX320_.jpg",
+    "alt": "Walton Goggins",
+    "caption": "Walton Goggins"
+  },
+  "jimmy-o-yang": {
+    "path": "/images/jimmy-o-yang.jpg",
+    "width": 320,
+    "height": 480,
+    "sourceUrl": "https://www.imdb.com/name/nm4497202/",
+    "imageUrl": "https://m.media-amazon.com/images/M/MV5BOGUxN2MxYzQtZmIzNC00ZDc5LTkwMGMtYzA5ZjdlZTEzNmVlXkEyXkFqcGc@._V1_CR1062,126,918,1377_QL85_UX320_.jpg",
+    "alt": "Jimmy O. Yang",
+    "caption": "Jimmy O. Yang"
+  },
+  "hailee-steinfeld": {
+    "path": "/images/hailee-steinfeld.jpg",
+    "width": 320,
+    "height": 320,
+    "sourceUrl": "https://www.imdb.com/name/nm2794962/",
+    "imageUrl": "https://m.media-amazon.com/images/M/MV5BYjg0MjA4OGEtMTc1ZS00ZmJhLTgyYjItMTY4YjI0NjVjNjllXkEyXkFqcGc@._V1_QL85_UX320_.jpg",
+    "alt": "Hailee Steinfeld",
+    "caption": "Hailee Steinfeld"
+  },
+  "zach-cherry": {
+    "path": "/images/zach-cherry.jpg",
+    "width": 320,
+    "height": 480,
+    "sourceUrl": "https://www.imdb.com/name/nm7100086/",
+    "imageUrl": "https://m.media-amazon.com/images/M/MV5BOTk1YzhmYWYtZTUwNC00ODc4LTgwNWItMzYxNWFlYmFiNGZjXkEyXkFqcGc@._V1_QL85_UX320_.jpg",
+    "alt": "Zach Cherry",
+    "caption": "Zach Cherry"
+  },
+  "thomas-middleditch": {
+    "path": "/images/thomas-middleditch.jpg",
+    "width": 320,
+    "height": 214,
+    "sourceUrl": "https://www.imdb.com/name/nm3042755/",
+    "imageUrl": "https://m.media-amazon.com/images/M/MV5BM2E4YjFjZDAtMDBkNi00Nzk0LWI0NDktZDdkZTc3MThjZmZjXkEyXkFqcGc@._V1_QL85_UX320_.jpg",
+    "alt": "Thomas Middleditch",
+    "caption": "Thomas Middleditch"
+  },
+  "josh-brener": {
+    "path": "/images/josh-brener.jpg",
+    "width": 320,
+    "height": 481,
+    "sourceUrl": "https://www.imdb.com/name/nm3091777/",
+    "imageUrl": "https://m.media-amazon.com/images/M/MV5BMTQzNjczMzMyNV5BMl5BanBnXkFtZTgwMzgyMDY5MzE@._V1_QL85_UX320_.jpg",
+    "alt": "Josh Brener",
+    "caption": "Josh Brener"
+  },
+  "martin-starr": {
+    "path": "/images/martin-starr.jpg",
+    "width": 320,
+    "height": 388,
+    "sourceUrl": "https://www.imdb.com/name/nm0771414/",
+    "imageUrl": "https://m.media-amazon.com/images/M/MV5BNmQ5MzM5ZTEtNTMyNS00YTNkLWJiNjItYTI2NThiZTMyYWY4XkEyXkFqcGc@._V1_QL85_UX320_.jpg",
+    "alt": "Martin Starr",
+    "caption": "Martin Starr in There's Something in the Barn (2023)"
+  },
+  "kumail-nanjiani": {
+    "path": "/images/kumail-nanjiani.jpg",
+    "width": 320,
+    "height": 427,
+    "sourceUrl": "https://www.imdb.com/name/nm3529685/",
+    "imageUrl": "https://m.media-amazon.com/images/M/MV5BNzBlMThkNzQtNmQ1OS00MWRiLTg1ZDMtNjM3ZTBlY2RhNjEyXkEyXkFqcGc@._V1_QL85_UX320_.jpg",
+    "alt": "Kumail Nanjiani",
+    "caption": "Kumail Nanjiani"
+  },
+  "t-j-miller": {
+    "path": "/images/t-j-miller.jpg",
+    "width": 320,
+    "height": 460,
+    "sourceUrl": "https://www.imdb.com/name/nm2554352/",
+    "imageUrl": "https://m.media-amazon.com/images/M/MV5BMjIwMzI0NTEwMF5BMl5BanBnXkFtZTcwMjk4MDkxNA@@._V1_QL85_UX320_.jpg",
+    "alt": "T.J. Miller",
+    "caption": "T.J. Miller"
+  },
+  "paul-dano": {
+    "path": "/images/paul-dano.jpg",
+    "width": 320,
+    "height": 442,
+    "sourceUrl": "https://www.imdb.com/name/nm0200452/",
+    "imageUrl": "https://m.media-amazon.com/images/M/MV5BMjMwMzE1OTc0OF5BMl5BanBnXkFtZTcwMDU2NTg0Nw@@._V1_QL85_UX320_.jpg",
+    "alt": "Paul Dano",
+    "caption": "Paul Dano"
+  },
+  "colin-farrell": {
+    "path": "/images/colin-farrell.jpg",
+    "width": 320,
+    "height": 459,
+    "sourceUrl": "https://www.imdb.com/name/nm0268199/",
+    "imageUrl": "https://m.media-amazon.com/images/M/MV5BMTg4NzM5NDk0MV5BMl5BanBnXkFtZTcwNzAzMTUxNw@@._V1_QL85_UX320_.jpg",
+    "alt": "Colin Farrell",
+    "caption": "Colin Farrell"
+  },
+  "john-turturro": {
+    "path": "/images/john-turturro.jpg",
+    "width": 320,
+    "height": 384,
+    "sourceUrl": "https://www.imdb.com/name/nm0001806/",
+    "imageUrl": "https://m.media-amazon.com/images/M/MV5BNzYwNjgwMjMxMF5BMl5BanBnXkFtZTcwNjUwOTc3NQ@@._V1_QL85_UX320_.jpg",
+    "alt": "John Turturro",
+    "caption": "John Turturro"
+  },
+  "andy-serkis": {
+    "path": "/images/andy-serkis.jpg",
+    "width": 320,
+    "height": 480,
+    "sourceUrl": "https://www.imdb.com/name/nm0785227/",
+    "imageUrl": "https://m.media-amazon.com/images/M/MV5BMDU0MTUyMzktMDA3Yy00ZDhkLTkwMWEtOWQ3MzQwYmY3ZWI0XkEyXkFqcGc@._V1_QL85_UX320_.jpg",
+    "alt": "Andy Serkis",
+    "caption": "Andy Serkis"
+  },
+  "hugh-jackman": {
+    "path": "/images/hugh-jackman.jpg",
+    "width": 320,
+    "height": 481,
+    "sourceUrl": "https://www.imdb.com/name/nm0413168/",
+    "imageUrl": "https://m.media-amazon.com/images/M/MV5BNDExMzIzNjk3Nl5BMl5BanBnXkFtZTcwOTE4NDU5OA@@._V1_QL85_UX320_.jpg",
+    "alt": "Hugh Jackman",
+    "caption": "Hugh Jackman"
+  },
+  "dylan-minnette": {
+    "path": "/images/dylan-minnette.jpg",
+    "width": 320,
+    "height": 455,
+    "sourceUrl": "https://www.imdb.com/name/nm1910255/",
+    "imageUrl": "https://m.media-amazon.com/images/M/MV5BMjllZTBkZDQtOGFkZS00ZWI2LWI2NzktZDEwODFiNTViMzg4XkEyXkFqcGc@._V1_QL85_UX320_.jpg",
+    "alt": "Dylan Minnette",
+    "caption": "Dylan Minnette"
+  },
+  "owen-wilson": {
+    "path": "/images/owen-wilson.jpg",
+    "width": 320,
+    "height": 510,
+    "sourceUrl": "https://www.imdb.com/name/nm0005562/",
+    "imageUrl": "https://m.media-amazon.com/images/M/MV5BMTgwMzQ4ODYxMV5BMl5BanBnXkFtZTcwNDAwMTc2NQ@@._V1_QL85_UX320_.jpg",
+    "alt": "Owen Wilson",
+    "caption": "Owen Wilson"
   }
 }

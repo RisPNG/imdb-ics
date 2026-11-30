@@ -189,8 +189,24 @@ The website uses semantic HTML, a shared stylesheet, system fonts, and a small o
 | Bill Hader | [nm0352778](https://www.imdb.com/name/nm0352778/) | `bill-hader.ics` |
 | Emma Stone | [nm1297015](https://www.imdb.com/name/nm1297015/) | `emma-stone.ics` |
 | Michael Hollick | [nm2396647](https://www.imdb.com/name/nm2396647/) | `michael-hollick.ics` |
+| Walton Goggins | [nm0324658](https://www.imdb.com/name/nm0324658/) | `walton-goggins.ics` |
+| Jimmy O. Yang | [nm4497202](https://www.imdb.com/name/nm4497202/) | `jimmy-o-yang.ics` |
+| Hailee Steinfeld | [nm2794962](https://www.imdb.com/name/nm2794962/) | `hailee-steinfeld.ics` |
+| Zach Cherry | [nm7100086](https://www.imdb.com/name/nm7100086/) | `zach-cherry.ics` |
+| Thomas Middleditch | [nm3042755](https://www.imdb.com/name/nm3042755/) | `thomas-middleditch.ics` |
+| Josh Brener | [nm3091777](https://www.imdb.com/name/nm3091777/) | `josh-brener.ics` |
+| Martin Starr | [nm0771414](https://www.imdb.com/name/nm0771414/) | `martin-starr.ics` |
+| Kumail Nanjiani | [nm3529685](https://www.imdb.com/name/nm3529685/) | `kumail-nanjiani.ics` |
+| T.J. Miller | [nm2554352](https://www.imdb.com/name/nm2554352/) | `t-j-miller.ics` |
+| Paul Dano | [nm0200452](https://www.imdb.com/name/nm0200452/) | `paul-dano.ics` |
+| Colin Farrell | [nm0268199](https://www.imdb.com/name/nm0268199/) | `colin-farrell.ics` |
+| John Turturro | [nm0001806](https://www.imdb.com/name/nm0001806/) | `john-turturro.ics` |
+| Andy Serkis | [nm0785227](https://www.imdb.com/name/nm0785227/) | `andy-serkis.ics` |
+| Hugh Jackman | [nm0413168](https://www.imdb.com/name/nm0413168/) | `hugh-jackman.ics` |
+| Dylan Minnette | [nm1910255](https://www.imdb.com/name/nm1910255/) | `dylan-minnette.ics` |
+| Owen Wilson | [nm0005562](https://www.imdb.com/name/nm0005562/) | `owen-wilson.ics` |
 
-The configured set contains three interests and 177 people, giving 180 source calendars and one combined calendar, or 181 feeds in total. Edit `SOURCES` in `src/config.mjs` to add or change sources. This is a fixed source list and does not automatically synchronise with an IMDb favourites page.
+The configured set contains three interests and 193 people, giving 196 source calendars and one combined calendar, or 197 feeds in total. Edit `SOURCES` in `src/config.mjs` to add or change sources. This is a fixed source list and does not automatically synchronise with an IMDb favourites page.
 
 All releases includes dates from 1 January two years before the current year through 31 December three years after it. In 2026, that is 1 January 2024 through 31 December 2029, inclusive. The window advances each 1 January in UTC without requiring a source refresh. Individual people and interest calendars keep their full date range. Every feed publishes active releases with their source attribution and episode groups. The saved archive retains every event and revision, including cancellations and events outside the combined feed's published window.
 
@@ -349,9 +365,9 @@ The homepage has the combined subscription, three interest calendars, and an alp
 
 The central palette uses IMDb-inspired yellow accents, a dark header, and system light/dark preferences. Keyboard focus, skip navigation, and print and narrow-screen styles remain available. The copy script uses the browser Clipboard API. If it is unavailable, the visible address can be copied manually. A refused clipboard write selects the address and announces the fallback. CSP permits only the required same-origin stylesheet, script, and images, restricts framing and other unneeded resources, and responses include `X-Content-Type-Options: nosniff`.
 
-The 180 images are saved in `public/images/`, with their source URLs and dimensions recorded in `src/profile-images.json`. People use single-person headshots or portraits framed around the head and shoulders. Keep suitable portraits when updating the collection, and replace missing pictures or wider shots selectively. Use an existing source portrait rendition where available. IMDb, official profiles, agency pages, publishers, and Wikimedia Commons provide the saved photos. Commons images retain their photographer and licence credits in the manifest and on the profile page. Pages never request image metadata or remote images at runtime. To replace an image, save the new local asset and update its manifest entry with the source URL, accurate dimensions, and any required credit. `src/profiles.json` contains brief original summaries based on established work, with direct references and no automatic biography updates.
+The 196 images are saved in `public/images/`, with their source URLs and dimensions recorded in `src/profile-images.json`. People use single-person headshots or portraits framed around the head and shoulders. Keep suitable portraits when updating the collection, and replace missing pictures or wider shots selectively. Use an existing source portrait rendition where available. IMDb, official profiles, agency pages, publishers, and Wikimedia Commons provide the saved photos. Commons images retain their photographer and licence credits in the manifest and on the profile page. Pages never request image metadata or remote images at runtime. To replace an image, save the new local asset and update its manifest entry with the source URL, accurate dimensions, and any required credit. `src/profiles.json` contains brief original summaries based on established work, with direct references and no automatic biography updates.
 
-The project check validates all 180 source pages as well as homepage loading, ready, saved-data, and error states in both time modes. It checks local navigation and assets, source coverage, image dimensions, accessible address labels, copy targets, and byte budgets. Tests also cover copying success and failure, source-specific release lists, canonical page redirects, and existing feed behaviour.
+The project check validates all 196 source pages as well as homepage loading, ready, saved-data, and error states in both time modes. It checks local navigation and assets, source coverage, image dimensions, accessible address labels, copy targets, and byte budgets. Tests also cover copying success and failure, source-specific release lists, canonical page redirects, and existing feed behaviour.
 
 The capacity regression uses the configured source count and more than 62,000 events, including shared releases, episode batches, and cancellation history. Its initial snapshot exceeds the previous 64 MiB uncompressed limit. The first filtered refresh cancels thousands of previously published releases while preserving every historical UID and the releases that remain eligible. It checks repeated HTTP downloads, gzip round trips, HEAD and conditional requests, paused identity and compressed downloads during refresh and persistence, interrupted clients, and a separate-process restart that preserves every calendar byte. Each phase uses the configured 192 MiB heap limit and checks that peak process memory stays below 512 MiB. This fixture covers the current production scale rather than guaranteeing capacity for every possible source collection.
 

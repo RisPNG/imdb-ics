@@ -1176,5 +1176,101 @@
     "roles": ["Actor", "Stunts"],
     "knownFor": ["Grand Theft Auto IV", "Law & Order: Special Victims Unit", "Hawaii Five-0"],
     "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm2396647/" }]
+  },
+  "walton-goggins": {
+    "summary": "Walton Goggins is an American actor known for playing Boyd Crowder in Justified and Shane Vendrell in The Shield. His films include Django Unchained and The Hateful Eight, and he starred in Fallout and The White Lotus.",
+    "roles": ["Actor", "Producer", "Soundtrack"],
+    "knownFor": ["Justified", "The Hateful Eight", "Django Unchained"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0324658/" }]
+  },
+  "jimmy-o-yang": {
+    "summary": "Jimmy O. Yang is a Hong Kong-born actor and stand-up comedian who played Jian-Yang in Silicon Valley. His films include Crazy Rich Asians and Love Hard, and he starred in Interior Chinatown.",
+    "roles": ["Actor", "Writer", "Producer"],
+    "knownFor": ["Silicon Valley", "Crazy Rich Asians", "Love Hard"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm4497202/" }]
+  },
+  "hailee-steinfeld": {
+    "summary": "Hailee Steinfeld is an American actress and singer who received an Academy Award nomination for True Grit. She voiced Vi in Arcane, played Kate Bishop in Hawkeye, and starred in The Edge of Seventeen and Sinners.",
+    "roles": ["Actress", "Producer", "Composer"],
+    "knownFor": ["True Grit", "The Edge of Seventeen", "Sinners"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm2794962/" }]
+  },
+  "zach-cherry": {
+    "summary": "Zach Cherry is an American actor who plays Dylan George in Severance. His other work includes Shang-Chi and the Legend of the Ten Rings, Succession, and You.",
+    "roles": ["Actor"],
+    "knownFor": ["Severance", "Shang-Chi and the Legend of the Ten Rings", "Succession"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm7100086/" }]
+  },
+  "thomas-middleditch": {
+    "summary": "Thomas Middleditch is a Canadian actor and comedian who played Richard Hendricks in Silicon Valley. He voices Terry in Solar Opposites and appeared in The Wolf of Wall Street and Godzilla: King of the Monsters.",
+    "roles": ["Actor", "Music Department", "Writer"],
+    "knownFor": ["Silicon Valley", "Solar Opposites", "Captain Underpants: The First Epic Movie"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm3042755/" }]
+  },
+  "josh-brener": {
+    "summary": "Josh Brener is an American actor who played Big Head in Silicon Valley. He also appeared in Mythic Quest, The Last of Us, and 3 Body Problem.",
+    "roles": ["Actor", "Producer", "Writer"],
+    "knownFor": ["Silicon Valley", "Mythic Quest", "The Last of Us"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm3091777/" }]
+  },
+  "martin-starr": {
+    "summary": "Martin Starr is an American actor who first gained attention in Freaks and Geeks and later played Gilfoyle in Silicon Valley. His films include Knocked Up, Adventureland, and Spider-Man: Homecoming.",
+    "roles": ["Actor", "Producer", "Writer"],
+    "knownFor": ["Silicon Valley", "Adventureland", "Spider-Man: Homecoming"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0771414/" }]
+  },
+  "kumail-nanjiani": {
+    "summary": "Kumail Nanjiani is a Pakistani-American actor and comedian who played Dinesh in Silicon Valley. He co-wrote and starred in The Big Sick and played Kingo in Eternals.",
+    "roles": ["Actor", "Writer", "Producer"],
+    "knownFor": ["The Big Sick", "Silicon Valley", "Eternals"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm3529685/" }]
+  },
+  "t-j-miller": {
+    "summary": "T.J. Miller is an American actor and comedian who played Erlich Bachman in Silicon Valley. His films include Cloverfield and Deadpool, and he voiced Fred in Big Hero 6.",
+    "roles": ["Actor", "Writer", "Producer"],
+    "knownFor": ["Silicon Valley", "Deadpool", "Big Hero 6"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm2554352/" }]
+  },
+  "paul-dano": {
+    "summary": "Paul Dano is an American actor and filmmaker whose films include Little Miss Sunshine, There Will Be Blood, and 12 Years a Slave. He played the Riddler in The Batman and directed Wildlife.",
+    "roles": ["Actor", "Producer", "Director"],
+    "knownFor": ["There Will Be Blood", "Little Miss Sunshine", "The Batman"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0200452/" }]
+  },
+  "colin-farrell": {
+    "summary": "Colin Farrell is an Irish actor whose films include In Bruges, The Lobster, and The Banshees of Inisherin. He played Oz Cobb in The Batman and led the series The Penguin.",
+    "roles": ["Actor", "Producer", "Director"],
+    "knownFor": ["In Bruges", "The Banshees of Inisherin", "The Penguin"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0268199/" }]
+  },
+  "john-turturro": {
+    "summary": "John Turturro is an American actor and filmmaker known for his work with the Coen brothers in Barton Fink, The Big Lebowski, and O Brother, Where Art Thou? He plays Irving Bailiff in Severance and directed Fading Gigolo.",
+    "roles": ["Actor", "Writer", "Producer"],
+    "knownFor": ["Barton Fink", "O Brother, Where Art Thou?", "Severance"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0001806/" }]
+  },
+  "andy-serkis": {
+    "summary": "Andy Serkis is an English actor and director known for performance capture roles, including Gollum in The Lord of the Rings and Caesar in the Planet of the Apes films. He directed Venom: Let There Be Carnage and played Kino Loy in Andor.",
+    "roles": ["Actor", "Producer", "Director"],
+    "knownFor": ["The Lord of the Rings: The Two Towers", "War for the Planet of the Apes", "Andor"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0785227/" }]
+  },
+  "hugh-jackman": {
+    "summary": "Hugh Jackman is an Australian actor and singer best known for playing Wolverine in the X-Men films, Logan, and Deadpool & Wolverine. His other work includes Les Misérables, The Prestige, and The Greatest Showman.",
+    "roles": ["Actor", "Producer", "Additional Crew"],
+    "knownFor": ["Logan", "Les Misérables", "The Prestige"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0413168/" }]
+  },
+  "dylan-minnette": {
+    "summary": "Dylan Minnette is an American actor and musician who played Clay Jensen in 13 Reasons Why. His films include Prisoners, Let Me In, and Don't Breathe.",
+    "roles": ["Actor", "Soundtrack"],
+    "knownFor": ["13 Reasons Why", "Prisoners", "Don't Breathe"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm1910255/" }]
+  },
+  "owen-wilson": {
+    "summary": "Owen Wilson is an American actor and writer who co-wrote Bottle Rocket and The Royal Tenenbaums with Wes Anderson. His films include Wedding Crashers, Midnight in Paris, and Cars, and he plays Mobius in Loki.",
+    "roles": ["Actor", "Producer", "Writer"],
+    "knownFor": ["The Royal Tenenbaums", "Wedding Crashers", "Loki"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0005562/" }]
   }
 }
