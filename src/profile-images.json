@@ -1791,5 +1791,14 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMTgwMzQ4ODYxMV5BMl5BanBnXkFtZTcwNDAwMTc2NQ@@._V1_QL85_UX320_.jpg",
     "alt": "Owen Wilson",
     "caption": "Owen Wilson"
+  },
+  "andrew-garfield": {
+    "path": "/images/andrew-garfield.jpg",
+    "width": 320,
+    "height": 480,
+    "sourceUrl": "https://www.imdb.com/name/nm1940449/",
+    "imageUrl": "https://m.media-amazon.com/images/M/MV5BYWQyNzhiZjYtNjJlOS00MTRlLWI0YTYtZjg1YzJmNTc2YjQwXkEyXkFqcGc@._V1_QL85_UX320_.jpg",
+    "alt": "Andrew Garfield",
+    "caption": "Andrew Garfield"
   }
 }

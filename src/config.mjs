@@ -198,6 +198,7 @@ export const SOURCES = Object.freeze([
   { slug: 'hugh-jackman', id: 'nm0413168', kind: 'name', label: 'Hugh Jackman' },
   { slug: 'dylan-minnette', id: 'nm1910255', kind: 'name', label: 'Dylan Minnette' },
   { slug: 'owen-wilson', id: 'nm0005562', kind: 'name', label: 'Owen Wilson' },
+  { slug: 'andrew-garfield', id: 'nm1940449', kind: 'name', label: 'Andrew Garfield' },
 ].map((source) => Object.freeze({
   ...source,
   url: `https://www.imdb.com/${source.kind === 'interest' ? 'interest' : 'name'}/${source.id}/`,

@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadConfig, SOURCES } from '../src/config.mjs';
 
-test('196 unique sources and all-day default preserve the requested IDs and existing subscription paths', () => {
+test('197 unique sources and all-day default preserve the requested IDs and existing subscription paths', () => {
   assert.deepEqual(SOURCES.map((source) => source.id), [
     'in0000248', 'in0000243', 'in0000244', 'nm0319213', 'nm1551598',
     'nm0252230', 'nm10735410', 'nm2255973', 'nm0671567', 'nm0350453', 'nm0151419',
@@ -42,10 +42,10 @@ test('196 unique sources and all-day default preserve the requested IDs and exis
     'nm0324658', 'nm4497202', 'nm2794962', 'nm7100086', 'nm3042755',
     'nm3091777', 'nm0771414', 'nm3529685', 'nm2554352', 'nm0200452',
     'nm0268199', 'nm0001806', 'nm0785227', 'nm0413168', 'nm1910255',
-    'nm0005562',
+    'nm0005562', 'nm1940449',
   ]);
-  assert.equal(new Set(SOURCES.map((source) => source.id)).size, 196);
-  assert.equal(new Set(SOURCES.map((source) => source.slug)).size, 196);
+  assert.equal(new Set(SOURCES.map((source) => source.id)).size, 197);
+  assert.equal(new Set(SOURCES.map((source) => source.slug)).size, 197);
   assert.deepEqual(SOURCES.slice(0, 5).map((source) => source.slug), ['marvel', 'star-wars', 'dc', 'vince-gilligan', 'justin-roiland']);
   assert(SOURCES.slice(5).every((source) => source.kind === 'name'));
   assert.equal(loadConfig({}).eventTimeMode, 'date');

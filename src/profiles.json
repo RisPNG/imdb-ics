@@ -1272,5 +1272,11 @@
     "roles": ["Actor", "Producer", "Writer"],
     "knownFor": ["The Royal Tenenbaums", "Wedding Crashers", "Loki"],
     "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm0005562/" }]
+  },
+  "andrew-garfield": {
+    "summary": "Andrew Garfield is a British-American actor who played Peter Parker in The Amazing Spider-Man films and Eduardo Saverin in The Social Network. His performances in Hacksaw Ridge and Tick, Tick... Boom! earned Academy Award nominations.",
+    "roles": ["Actor", "Producer", "Soundtrack"],
+    "knownFor": ["Hacksaw Ridge", "The Social Network", "The Amazing Spider-Man"],
+    "references": [{ "label": "IMDb biography and credits", "url": "https://www.imdb.com/name/nm1940449/" }]
   }
 }
