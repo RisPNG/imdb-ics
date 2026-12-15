@@ -81,6 +81,22 @@ test('accepts a completely excluded person and rejects an incomplete filtered fi
   }), (error) => error.code === 'INCOMPLETE_RESULT');
 });
 
+test('omits an ID without a title record and rejects a partly missing record', async () => {
+  const empty = { node: { title: { id: 'tt38371558', titleText: null, releaseDate: null, titleType: null, interests: connection(), externalLinks: connection(), series: null } } };
+  const responses = [page([empty], 2, true, 'next'), page([empty, title('tt5000000', 'An eligible movie')], 2)];
+  const result = await fetchSource(person, { fetchImpl: async () => json(responses.shift()) });
+  assert.equal(result.total, 1);
+  assert.equal(result.omitted, 0);
+  assert.deepEqual(result.titles.map((entry) => entry.id), ['tt5000000']);
+  assert.deepEqual(result.warnings, ['IMDb listed tt38371558 without a title record, so it was omitted.']);
+
+  for (const field of ['titleText', 'titleType']) {
+    const partial = title('tt5000000', 'A movie');
+    partial.node.title[field] = null;
+    await assert.rejects(fetchSource(person, { fetchImpl: async () => json(page([partial])) }), (error) => error.code === 'INCOMPLETE_RESULT');
+  }
+});
+
 for (const source of [marvel, person]) {
   test(`excludes every disallowed category and parent series from ${source.kind} releases`, async () => {
     const blocked = TITLE_EXCLUSIONS.interestIds.flatMap((id, index) => {

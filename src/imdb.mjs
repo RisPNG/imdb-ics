@@ -186,6 +186,14 @@ async function readTitles(source, { fetchImpl, signal }) {
 
     for (const edge of page.edges) {
       const title = edge?.node?.title;
+      // IMDb can list an ID without a title record. It still counts toward the reported total.
+      if (title?.titleText === null && title.titleType === null && /^tt\d{7,10}$/.test(title.id)) {
+        if (titles.get(title.id)?.title !== undefined) invalid(`title ${title.id} changed during pagination; retry the refresh.`);
+        titles.set(title.id, { id: title.id });
+        excludedIds.add(title.id);
+        warnings.add(`IMDb listed ${title.id} without a title record, so it was omitted.`);
+        continue;
+      }
       if (!title || !/^tt\d{7,10}$/.test(title.id)
           || typeof title.titleText?.text !== 'string' || !title.titleText.text.trim()) {
         invalid('a title is missing its ID or text.');
